@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wen Quan - research profile for postdoctoral collaboration in healthy ageing, public health, environmental determinants of health, and computational assessment.">
+  <title>Wen Quan | Healthy Ageing Research</title>
+  <style>
+    :root {
+      --ink: #1d2b30;
+      --muted: #607078;
+      --paper: #f7faf9;
+      --surface: #ffffff;
+      --line: #d5e0df;
+      --teal: #0d5c63;
+      --deep: #123b4a;
+      --coral: #c56a52;
+      --soft-teal: #e5f1ef;
+      --soft-coral: #f8ece7;
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+      letter-spacing: 0;
+    }
+    a { color: var(--teal); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--coral); }
+    img { display: block; max-width: 100%; }
+    .skip-link { position: absolute; left: -9999px; top: 8px; }
+    .skip-link:focus { left: 12px; z-index: 20; background: var(--surface); padding: 8px 12px; }
+    .site-header { position: sticky; top: 0; z-index: 10; background: rgba(247, 250, 249, .96); border-bottom: 1px solid var(--line); backdrop-filter: blur(10px); }
+    .nav { width: min(1200px, 100%); margin: 0 auto; padding: 14px 22px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { color: var(--deep); font-weight: 800; text-decoration: none; }
+    .brand span { color: var(--coral); font-weight: 600; }
+    .nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 15px; font-size: 13px; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--teal); }
+    .page { width: min(1200px, 100%); margin: 0 auto; padding: 0 22px 54px; }
+    .hero { padding: 66px 0 48px; display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 54px; align-items: center; border-bottom: 1px solid var(--line); }
+    .eyebrow { margin: 0 0 12px; color: var(--coral); font-size: 12px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    h1 { max-width: 760px; margin: 0; color: var(--deep); font-family: Georgia, "Times New Roman", serif; font-size: clamp(38px, 6vw, 70px); line-height: 1.02; font-weight: 500; }
+    .hero-subtitle { max-width: 720px; margin: 18px 0 0; color: var(--teal); font-size: clamp(19px, 3vw, 28px); line-height: 1.18; }
+    .hero-copy { max-width: 730px; margin: 20px 0 0; color: var(--muted); font-size: 16px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+    .button { display: inline-flex; align-items: center; min-height: 42px; padding: 9px 14px; border: 1px solid var(--teal); border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 760; }
+    .button.primary { color: #fff; background: var(--teal); }
+    .button.secondary { color: var(--teal); background: transparent; }
+    .button:hover { text-decoration: none; transform: translateY(-1px); }
+    .portrait { width: 220px; aspect-ratio: 4 / 5; object-fit: cover; justify-self: end; border: 8px solid var(--surface); outline: 1px solid var(--line); }
+    .contact-line { margin: 18px 0 0; color: var(--muted); font-size: 13px; }
+    .section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+    .section-heading { display: grid; grid-template-columns: minmax(190px, .34fr) minmax(0, 1fr); gap: 30px; align-items: start; margin-bottom: 25px; }
+    h2 { margin: 0; color: var(--deep); font-family: Georgia, "Times New Roman", serif; font-size: 31px; line-height: 1.08; font-weight: 500; }
+    .section-lead { max-width: 760px; margin: 0; color: var(--muted); }
+    .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .research-item { padding: 20px; border: 1px solid var(--line); border-top: 3px solid var(--teal); background: var(--surface); border-radius: var(--radius); }
+    .research-item:nth-child(2) { border-top-color: var(--coral); }
+    .research-item:nth-child(3) { border-top-color: var(--deep); }
+    h3 { margin: 0 0 10px; color: var(--deep); font-size: 17px; line-height: 1.25; }
+    .research-item p, .panel p { margin: 0; color: var(--muted); font-size: 14px; }
+    .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+    .panel { padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+    .panel.soft-teal { background: var(--soft-teal); }
+    .panel.soft-coral { background: var(--soft-coral); }
+    .plain-list { margin: 0; padding-left: 19px; color: var(--muted); font-size: 14px; }
+    .plain-list li { margin-bottom: 7px; }
+    .plain-list li:last-child { margin-bottom: 0; }
+    .publication-list { display: grid; gap: 0; }
+    .publication { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 17px; padding: 19px 0; border-top: 1px solid var(--line); }
+    .publication:first-child { border-top: 0; padding-top: 0; }
+    .pub-number { color: var(--coral); font-family: Georgia, "Times New Roman", serif; font-size: 25px; line-height: 1; }
+    .pub-title { margin: 0 0 5px; color: var(--deep); font-size: 15px; font-weight: 800; line-height: 1.35; }
+    .pub-meta { margin: 0; color: var(--muted); font-size: 13px; }
+    .pub-status { display: inline-block; margin-top: 7px; padding: 3px 8px; border: 1px solid #c3ded9; border-radius: 999px; color: var(--teal); background: var(--soft-teal); font-size: 11px; font-weight: 750; }
+    .project-list { display: grid; gap: 0; }
+    .project-line { padding: 17px 0; border-top: 1px solid var(--line); }
+    .project-line:first-child { border-top: 0; padding-top: 0; }
+    .project-line strong { display: block; margin-bottom: 4px; color: var(--deep); font-size: 15px; }
+    .project-line span { color: var(--muted); font-size: 13px; }
+    .output-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .output { padding: 19px; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); }
+    .output strong { display: block; margin-bottom: 6px; color: var(--deep); font-size: 15px; }
+    .output span { color: var(--muted); font-size: 13px; }
+    .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .8fr); gap: 20px; align-items: start; }
+    .site-footer { width: min(1200px, 100%); margin: 0 auto; padding: 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 12px; }
+    @media (max-width: 860px) {
+      .nav { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .nav-links { justify-content: flex-start; gap: 12px; }
+      .hero { grid-template-columns: 1fr; gap: 28px; padding-top: 46px; }
+      .portrait { justify-self: start; width: 160px; }
+      .section-heading { grid-template-columns: 1fr; gap: 10px; }
+      .research-grid, .split, .output-grid, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .page { padding-left: 15px; padding-right: 15px; }
+      .nav { padding-left: 15px; padding-right: 15px; }
+      .publication { grid-template-columns: 28px minmax(0, 1fr); gap: 10px; }
+    }
+    @media print {
+      .site-header { position: static; }
+      .hero-actions { display: none; }
+      .page { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="./">Wen Quan <span>/ Research Profile</span></a>
+      <div class="nav-links">
+        <a href="#focus">Research focus</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#outputs">Outputs</a>
+        <a href="#contact">Contact</a>
+        <a href="index.html">Opportunity tracker</a>
+        <a href="https://wenquan0816.github.io/schoolar-site/">Teacher site</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <section class="hero" aria-labelledby="intro-title">
+      <div>
+        <p class="eyebrow">Postdoctoral research profile</p>
+        <h1 id="intro-title">Healthy ageing, public health, and computational environmental assessment</h1>
+        <p class="hero-subtitle">Wen Quan | Built environment, ageing-in-place, and data-driven health research</p>
+        <p class="hero-copy">I study how homes, care environments, community facilities, and spatial conditions shape healthy ageing, safety, independence, wellbeing, and access to supportive services. My work connects built-environment evidence with public-health questions and computational assessment.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="Wen_Quan_Postdoc_CV.pdf">Download research CV</a>
+          <a class="button secondary" href="selected_publications_USM_Medical_Sciences.pdf">Selected publications</a>
+          <a class="button secondary" href="https://orcid.org/0009-0005-3975-8104">ORCID</a>
+        </div>
+        <p class="contact-line"><a href="mailto:wenquan@student.usm.my">wenquan@student.usm.my</a> | +60 12-938-6817 | Universiti Sains Malaysia, Pulau Pinang, Malaysia</p>
+      </div>
+      <img class="portrait" src="photo.png" alt="Portrait of Wen Quan">
+    </section>
+
+    <section id="focus" class="section" aria-labelledby="focus-title">
+      <div class="section-heading">
+        <h2 id="focus-title">Research focus</h2>
+        <p class="section-lead">My research profile is intentionally open to a suitable academic, research, or clinical collaborator and to interdisciplinary research groups. It is not restricted to a named professor or a single discipline.</p>
+      </div>
+      <div class="research-grid">
+        <article class="research-item"><h3>Healthy ageing and ageing-in-place</h3><p>Age-friendly homes, eldercare facilities, community services, independence, wellbeing, and equitable access to supportive environments.</p></article>
+        <article class="research-item"><h3>Environmental determinants of health</h3><p>Spatial conditions, accessibility, safety, resilience, residential quality, and the built-environment pathways that influence health and care outcomes.</p></article>
+        <article class="research-item"><h3>Computational public-health assessment</h3><p>Evidence synthesis, indicator extraction, spatial modelling, explainable prediction, and digital decision support for health-oriented interventions.</p></article>
+      </div>
+      <div class="split">
+        <article class="panel soft-teal"><h3>Current academic status</h3><p>PhD in Interior Design, School of Housing, Building and Planning, Universiti Sains Malaysia. Viva voce passed; final degree conferment is in progress.</p></article>
+        <article class="panel soft-coral"><h3>Potential postdoctoral contribution</h3><p>I can contribute to study design, evidence synthesis, environmental and spatial indicator development, data-driven assessment, explainable modelling, manuscript preparation, and interdisciplinary collaboration.</p></article>
+      </div>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="publications-title">
+      <div class="section-heading">
+        <h2 id="publications-title">Selected publications</h2>
+        <p class="section-lead">The core list below is curated for healthy ageing, public health, environmental-health, and computational postdoctoral conversations. Current peer-review manuscripts and two additional published outputs are separated below so their status is clear.</p>
+      </div>
+      <div class="publication-list">
+        <article class="publication"><div class="pub-number">01</div><div><p class="pub-title">AFLE-HIV: developing an age-friendly living environment assessment framework for elderly HIV-infected individuals in China.</p><p class="pub-meta"><em>BMC Public Health</em> (2026) | First author | <a href="https://doi.org/10.1186/s12889-026-27748-9">DOI</a></p></div></article>
+        <article class="publication"><div class="pub-number">02</div><div><p class="pub-title">Transforming vacant rural school buildings into age-friendly facilities under China's aging and low-fertility context: a natural language processing-based evaluation framework.</p><p class="pub-meta"><em>BMC Geriatrics</em> (2026) | First author | <a href="https://doi.org/10.1186/s12877-025-06772-1">DOI</a></p></div></article>
+        <article class="publication"><div class="pub-number">03</div><div><p class="pub-title">A community public health emergency resilience assessment framework based on contrastive learning and hyperbolic embedding.</p><p class="pub-meta"><em>Frontiers in Public Health</em> (2025) | First author | <a href="https://doi.org/10.3389/fpubh.2025.1651331">DOI</a></p></div></article>
+        <article class="publication"><div class="pub-number">04</div><div><p class="pub-title">A LSTM-based model predictive control method for unlocking the potential of building energy flexibility in Malaysian commercial buildings.</p><p class="pub-meta"><em>Scientific Reports</em> (2026) | First author | <a href="https://doi.org/10.1038/s41598-026-53501-8">DOI</a></p></div></article>
+        <article class="publication"><div class="pub-number">05</div><div><p class="pub-title">Assessment and prediction model for community resilience in China based on GANs and random forest regression.</p><p class="pub-meta"><em>Planning Malaysia</em> (2025) | Scopus-indexed; first author | <a href="https://doi.org/10.21837/pm.v23i38.1823">DOI</a></p></div></article>
+        <article class="publication"><div class="pub-number">06</div><div><p class="pub-title">Developing a comprehensive framework for assessing community resilience to public health emergencies in Henan Province: Insights from SciBERT analysis.</p><p class="pub-meta"><em>Planning Malaysia</em> (2025) | Scopus-indexed; first author | <a href="https://doi.org/10.21837/pm.v23i38.1822">DOI</a></p></div></article>
+      </div>
+      <div class="panel soft-teal" style="margin-top: 26px;">
+        <h3>Manuscripts in active peer review</h3>
+        <p class="section-lead" style="font-size: 13px; margin-bottom: 16px;">These ageing-, eldercare-, and age-friendly-environment manuscripts are currently in peer review and are not accepted or published papers.</p>
+        <div class="publication-list">
+          <article class="publication"><div class="pub-number">R1</div><div><p class="pub-title">Governing Fire Resilience for Older Residents in Hong Kong High-Rise Communities: An Evidence-Based Assessment Framework.</p><p class="pub-meta"><em>Humanities and Social Sciences Communications</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+          <article class="publication"><div class="pub-number">R2</div><div><p class="pub-title">Dual hierarchical attention-enhanced transfer learning for semantic segmentation of point clouds in age-friendly home environment assessment.</p><p class="pub-meta"><em>Journal of Big Data</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+          <article class="publication"><div class="pub-number">R3</div><div><p class="pub-title">An Older HIV-Infected Individual-Centric Framework for Age-Friendly Living Environment Assessment in China: Integrating Topic Modeling, Delphi Consensus, and Hierarchical Needs Analysis.</p><p class="pub-meta"><em>BMC Geriatrics</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+          <article class="publication"><div class="pub-number">R4</div><div><p class="pub-title">A Multi-Dimensional Resilience Assessment Framework for Indoor Aging-Friendly Environments: LLM-Driven Indicator Construction Using Google Gemini Pro.</p><p class="pub-meta"><em>Humanities and Social Sciences Communications</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+          <article class="publication"><div class="pub-number">R5</div><div><p class="pub-title">Digital-social connectedness and healthy ageing transitions in a multiple cohort study.</p><p class="pub-meta"><em>npj Digital Medicine</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+          <article class="publication"><div class="pub-number">R6</div><div><p class="pub-title">Building Age-Friendly Community Resilience in Post-Pandemic China: An Evidence-Based Multi-Criteria Assessment Framework for Public Health Emergency Preparedness.</p><p class="pub-meta"><em>Journal of Health, Population and Nutrition</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+          <article class="publication"><div class="pub-number">R7</div><div><p class="pub-title">Public Trust in AI-Using Care Providers in Elderly Care: A Conceptual Review through the Lens of Ability, Benevolence, and Integrity.</p><p class="pub-meta"><em>Universal Access in the Information Society</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+          <article class="publication"><div class="pub-number">R8</div><div><p class="pub-title">Toward a BIM-Integrated Spatial World Model for Aging-Friendly Resilience Assessment: A Conceptual Framework and Research Agenda.</p><p class="pub-meta"><em>Humanities and Social Sciences Communications</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+          <article class="publication"><div class="pub-number">R9</div><div><p class="pub-title">Left Behind but Not Forgotten: A Low-Cost Intelligent Safety Resilience Framework for Rural Elderly Living Alone in China.</p><p class="pub-meta"><em>BMC Geriatrics</em></p><span class="pub-status">Manuscript in peer review</span></div></article>
+        </div>
+      </div>
+      <div class="split">
+        <article class="panel"><h3>Additional published computational output</h3><p>Yanli Han; Quan Wen (2026). <em>IEEE Access</em>, 14, 67856-67869. Second author and corresponding author. <a href="https://doi.org/10.1109/ACCESS.2026.3686065">DOI</a></p></article>
+        <article class="panel"><h3>Additional published co-authored output</h3><p>Wenjing Xu; Mazran Ismail; Syafizal Shahruddin; Wen Quan; Yingrui Li (2025). <em>SAGE Open</em>, 15(2). Co-author. <a href="https://doi.org/10.1177/21582440251339936">DOI</a></p></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Related project experience</h2>
+        <p class="section-lead">Ageing-, care-, and health-oriented research projects, listed individually for quick review.</p>
+      </div>
+      <div class="project-list">
+        <article class="project-line"><strong>Comprehensive Aging-in-Place Renovation Framework for Legacy Residential Communities in Henan Province</strong><span>Principal Investigator; Henan Provincial Social Science Research Fund, SKL-2022-608 (2022).</span></article>
+        <article class="project-line"><strong>Adaptive Renovation Strategies for Existing Long-term Care Facilities under COVID-19 Safety Protocols</strong><span>Principal Investigator; Henan Provincial Department of Education, 2021-ZDJH-433 (2021).</span></article>
+        <article class="project-line"><strong>Integrated Healthcare-Housing Model for Community-Based Senior Living Facilities in Zhengzhou</strong><span>Principal Investigator; Zhengzhou Federation of Social Sciences, JX20190146 (2018).</span></article>
+        <article class="project-line"><strong>Interior Environment Design Strategies for Hospital Outpatient Departments in the Era of Telemedicine</strong><span>Principal Investigator; Henan Provincial Social Science Research Fund, SKL-2020-1566 (2020).</span></article>
+      </div>
+    </section>
+
+    <section id="outputs" class="section" aria-labelledby="outputs-title">
+      <div class="section-heading">
+        <h2 id="outputs-title">Research outputs</h2>
+        <p class="section-lead">Public-facing outputs that make the research easier to inspect and discuss with potential host groups.</p>
+      </div>
+      <div class="output-grid">
+        <a class="output" href="https://wenquan0816.github.io/age-friendly-community-map/"><strong>Age-friendly community assessment map</strong><span>Interactive prototype for indicator scoring, spatial visualisation, and decision support.</span></a>
+        <a class="output" href="https://github.com/WENQUAN0816/age-friendly-community-map"><strong>Open prototype repository</strong><span>Public code and implementation materials for the assessment map.</span></a>
+        <a class="output" href="https://orcid.org/0009-0005-3975-8104"><strong>ORCID research record</strong><span>Persistent identifier for publications and research activity.</span></a>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <h2 id="contact-title">Contact and materials</h2>
+        <p class="section-lead">For a possible postdoctoral project, please contact me or forward this profile to the closest-fit academic, research, or clinical collaborator or research group.</p>
+      </div>
+      <div class="contact-grid">
+        <article class="panel soft-teal"><h3>Research contact</h3><p><a href="mailto:wenquan@student.usm.my">wenquan@student.usm.my</a><br>+60 12-938-6817<br>Universiti Sains Malaysia, Pulau Pinang, Malaysia</p></article>
+        <article class="panel"><h3>Application materials</h3><p><a href="Wen_Quan_Postdoc_CV.pdf">Research CV</a><br><a href="selected_publications_USM_Medical_Sciences.pdf">Selected publications</a><br><a href="https://wenquan0816.github.io/schoolar-site/">Teacher site</a><br><a href="index.html">Postdoctoral opportunity tracker</a></p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Wen Quan | Research profile for postdoctoral collaboration</span>
+    <span>Last updated: 30 July 2026</span>
+  </footer>
+</body>
+</html>
