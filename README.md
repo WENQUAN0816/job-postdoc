@@ -37,6 +37,16 @@ Wen Quan 的求职申请总面板，把原来两个仓库合并成一个：
 
 改 `data/jobs.json` 后直接 push，GitHub Pages 自动重建（静态页，无构建步骤）。
 
+## 旧仓库状态（已归档，未删除）
+
+以下仓库已合并进本仓库，页面保留但不再更新；因 `gh` token 缺 `delete_repo` 权限，暂未删除：
+
+- `WENQUAN0816/wenjobstatus` — 教职面板（7 条，已并入本仓库）
+- `WENQUAN0816/postdoc` — 博后机会看板（72 条，已并入本仓库；研究简介页已迁为 `research-profile.html`）
+- `WENQUAN0816/csphd` — 原 CS PhD 申请材料（不再维护）
+
+本机备份：`C:\Users\Administrator\hermes_work\backup_repos_20261225\`
+
 ## License
 
 MIT
